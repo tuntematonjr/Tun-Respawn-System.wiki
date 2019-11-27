@@ -20,3 +20,8 @@ https://i.gyazo.com/2e3c5af2594bd70c10ce80ef4a6c1cea.png
 -Tun_Respawn_Role //param/role which define what gear to give unit.
 
 -Tun_Respawn_gearPath //Path to gearscript file what will be run on respawn.
+
+*In missin you need following markser
+
+- Respawn_Side
+- Tun_Respawn_Side
