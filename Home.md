@@ -21,7 +21,7 @@ https://i.gyazo.com/2e3c5af2594bd70c10ce80ef4a6c1cea.png
 
 -Tun_Respawn_gearPath //Path to gearscript file what will be run on respawn.
 
-*In missin you need following markser
+*In missin you need following modules
 
-- Respawn_Side
-- Tun_Respawn_Side
+- Tun_Respawn_Module_waitingarea
+- Tun_Respawn_Module_Respawn_point
