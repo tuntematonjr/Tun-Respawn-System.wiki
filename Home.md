@@ -1,8 +1,7 @@
 * In editor. 
 Atributes -> Multiplayer -> Respawn = Respawn on Custom Position
 and uncheck all options 
-
-https://i.gyazo.com/2e3c5af2594bd70c10ce80ef4a6c1cea.png
+![]( https://i.gyazo.com/2e3c5af2594bd70c10ce80ef4a6c1cea.png)
 
 * In description.ext 
 
