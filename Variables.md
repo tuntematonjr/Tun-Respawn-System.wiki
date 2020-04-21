@@ -51,7 +51,7 @@
 | `Tun_Respawn_savedgear`| (local) save player all gear | `[_uniform, _vest, _headGear, _backPack, _googles, _primaryWeapon, _secondaryWeapon, _handGunWeapon, _uniformItems, _vestItems, _backPackItems, _primaryWeaponItems, _secondaryWeaponItems, _handGunItems, _assignedItems]`|
 
 
-### Unit Variables
+### Unit/OBJ Variables
 | Variable        | Explanation           | Default  |
 | ------------- |:-------------:| -----:|
 | `Tun_Respawn_waiting_respawn`| Value (bool) if player is waiting respawn | `false` |
@@ -75,3 +75,28 @@
 | `Tun_MSP_clasnames_resistance`| Classname for msp vehicle | `I_Truck_02_transport_F` |
 | `Tun_MSP_clasnames_civilian`| Classname for msp vehicle | `C_Truck_02_transport_F` |
 | `Tun_MSP_`|  | ` ` |
+
+### Variables
+| Variable        | Explanation           | Default  |
+| ------------- |:-------------:| -----:|
+| `Tun_MSP_contested_east`| If true, MSP is contested/disabled | `false` |
+| `Tun_MSP_contested_west`| If true, MSP is contested/disabled | `false` |
+| `Tun_MSP_contested_guer`| If true, MSP is contested/disabled | `false` |
+| `Tun_MSP_contested_civ`| If true, MSP is contested/disabled | `false` |
+| `Tun_MSP_status_east`| If true, MSP is builded | `false` |
+| `Tun_MSP_status_west`| If true, MSP is builded | `false` |
+| `Tun_MSP_status_guer`| If true, MSP is builded | `false` |
+| `Tun_MSP_status_civ`| If true, MSP is builded | `false` |
+| `Tun_MSP_vehicle_east`| Active MSP vehicle, objnull if no active msp | `objnull` |
+| `Tun_MSP_vehicle_west`| Active MSP vehicle, objnull if no active msp | `objnull` |
+| `Tun_MSP_vehicle_guer`| Active MSP vehicle, objnull if no active msp | `objnull` |
+| `Tun_MSP_vehicle_civ`| Active MSP vehicle, objnull if no active msp | `objnull` |
+| `Tun_MSP_enemies_near`| True if there is enemies near MSP | `false` |
+
+
+
+### Unit/OBJ Variables
+| Variable        | Explanation           | Default  |
+| ------------- |:-------------:| -----:|
+| `Tun_MSP_side`| Side defined for all MSP vehicles type | `side` |
+| `Tun_MSP_objects`| MSP prop objects | `[]` |
