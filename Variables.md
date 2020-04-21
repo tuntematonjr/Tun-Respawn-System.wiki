@@ -5,7 +5,7 @@
 | ------------- |:-------------:| -----:|
 | `Tun_Respawn_enable      `| If true, enables respawn system | `false`|
 | `Tun_Respawn_killJIP       `| If true, kill all jip players after set time      |   `true` |
-| `Tun_Respawn_killJIP_time  `| Time after all JIPs are killed (Minutes)      |    `1` |
+| `Tun_Respawn_killJIP_time  `| Time after all JIPs are killed (Minutes)      |    `20` |
 | `Tun_Respawn_respawn_type  `| Wave respawn types `"default"`: Infinite waves. `"Sidetickets"`: Waves until side runs out of tickets     |    `default` |
 | `Tun_Respawn_use_gearscript  `| Use or not to use gearscript. Thats the real question      |    true |
 | `Tun_Respawn_time_west  `| Time between waves (minutes)      |    `15` |
@@ -15,10 +15,10 @@
 | `Tun_Respawn_spectate_Cameramode_1st  `| Enables 1st person camera for spectator |    `true` |
 | `Tun_Respawn_spectate_Cameramode_3th  `| Enables 3th person camera for spectator | `true` |
 | `Tun_Respawn_spectate_Cameramode_free  `| Enables free movement camera for spectator | `true` |
-| `Tun_Respawn_tickets_west`  | Side ticket count | `1` |
-| `Tun_Respawn_tickets_east`| Side ticket count | `1` |
-| `Tun_Respawn_tickets_guer`| Side ticket count | `1` |
-| `Tun_Respawn_tickets_civ`| Side ticket count | `1` |
+| `Tun_Respawn_tickets_west`  | Side ticket count | `0` |
+| `Tun_Respawn_tickets_east`| Side ticket count | `0` |
+| `Tun_Respawn_tickets_guer`| Side ticket count | `0` |
+| `Tun_Respawn_tickets_civ`| Side ticket count | `0` |
 
 ### Variables
 | Variable        | Explanation           | Default  |
