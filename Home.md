@@ -21,7 +21,9 @@ and uncheck all options.
 # If using gearscript, unit must have defined following variables.
 
 -Tun_Respawn_Role //param/role which define what gear to give unit. If this is missing, script will give error when trying to run
+`_unit setVariable ["Tun_Respawn_Role","SL", true]; // Tun respawn gear variable`
 
 -Tun_Respawn_gearPath //Path to gearscript file what will be run on respawn.
+`_unit setVariable ["Tun_Respawn_GearPath","loadouts\VDVDesert.sqf", true]; // Tun respawn gearscript path`
 
 At respawn this will call following line `[_role, player] call compile preprocessFileLineNumbers _gearScriptPath;` so you get 2 params, first one is `Tun_Respawn_Role ` and second is player
