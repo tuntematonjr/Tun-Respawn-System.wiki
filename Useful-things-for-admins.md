@@ -1,6 +1,6 @@
 * Force respawns for side.
-  * 0: Side ("west", "east", "guer", "civ") <STRING>
-  * 1: Reset Timer  <BOOL>
+  * 0: Side ("west", "east", "guer", "civ") STRING
+  * 1: Reset Timer BOOL
   * `["west", false] call Tun_Respawn_fnc_force_Respawn`
   * Run on server
 * Remaining tickets for side, can be modified at server
