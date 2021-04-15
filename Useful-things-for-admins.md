@@ -13,3 +13,4 @@
   * Tun_Respawn_wait_time_east
   * Tun_Respawn_wait_time_guer
   * Tun_Respawn_wait_time_civ
+* Kill switch for respawns. `tun_respawn_endRespawns` default `false`. Change it globaly to `true` and after that everyone go straight to specating after killed. Even if there is still tickets left.
