@@ -1,7 +1,7 @@
 * Force respawns for side.
   * 0: Side (west, east, resistance, civilian) SIDE
   * 1: Reset Timer BOOL
-  * `["west", false] call Tun_Respawn_fnc_force_Respawn`
+  * `[west, false] call Tun_Respawn_fnc_force_Respawn`
   * Run on server
 * Remaining tickets for side, can be modified at server
   * Tun_Respawn_tickets_west
