@@ -14,3 +14,5 @@
   * Tun_Respawn_wait_time_guer
   * Tun_Respawn_wait_time_civ
 * Kill switch for respawns. `tun_respawn_endRespawns` default `false`. Change it globaly to `true` and after that everyone go straight to specating after killed. Even if there is still tickets left.
+* If using player tickest, you can modify players ticket count using `[player, 10] call Tun_Respawn_fnc_updatePlayerTicketCount` Where first param is player and second is new ticket count. 
+
