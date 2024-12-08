@@ -3,7 +3,7 @@
   * `[west] call tunres_Respawn_fnc_getSideTicketCount`
 * Time when next wave comes. Time is checked from cba_missiontime. 
   * 0: Side (west, east, resistance, civilian) SIDE
-  * [west] call tunres_Respawn_fnc_getRemainingTime  
+  * `[west] call tunres_Respawn_fnc_getRemainingTime  `
 
 Admin can use the following chat commands:
 - `#force_respawn`: Requires a side variable (west,east,resistance,civilian).
